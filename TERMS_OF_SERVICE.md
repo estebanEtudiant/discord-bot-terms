@@ -118,7 +118,7 @@ Les présentes Conditions d'Utilisation sont régies par le **droit français**.
 Pour toute question relative à ces conditions :
 
 - **Serveur Discord** : Ouvrez un ticket via `/ticket`
-- **Email** : support@404tweaks.com *(remplacer par votre adresse réelle)*
+- **Email** : support@404tweaks.com
 
 ---
 
