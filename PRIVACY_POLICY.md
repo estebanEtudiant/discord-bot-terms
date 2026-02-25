@@ -125,7 +125,7 @@ Nous nous réservons le droit de modifier cette Politique de Confidentialité à
 Pour toute question relative à cette politique ou pour exercer vos droits :
 
 - **Serveur Discord** : Ouvrez un ticket via `/ticket`
-- **Email** : support@404tweaks.com *(remplacer par votre adresse réelle)*
+- **Email** : support@404tweaks.com
 
 ---
 
